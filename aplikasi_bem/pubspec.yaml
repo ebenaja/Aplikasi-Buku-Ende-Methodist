@@ -38,6 +38,5 @@ flutter:
   assets:
     - assets/logo/logo_methodist.png
     - assets/BEM/BEM_teks/
-    - assets/BEM/BEM_audio/
     - assets/NRM/NRM_teks/
     - assets/NRM/NRM_audio/
